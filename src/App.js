@@ -246,7 +246,7 @@ const SkincareSite = () => {
           <div className="flex items-center justify-between">
             <div>
               <h1 className="text-4xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
-                Glow Beauty
+                SkinThesis
               </h1>
               <p className="text-gray-600 mt-1">Radiance in every drop</p>
             </div>
@@ -537,13 +537,13 @@ const EmailPopup = ({ email, setEmail, handleEmailSubmit, onClose }) => {
 };
 
 const ShareModal = ({ product, onClose }) => {
-  const shareText = `I just got the amazing ${product.name} from Glow Beauty! 🌟`;
+  const shareText = `I just got the amazing ${product.name} from SkinThesis! 🌟`;
   
   return (
     <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
       <div className="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full">
         <h3 className="text-2xl font-bold text-gray-800 mb-4">Share Your Purchase</h3>
-        <p className="text-gray-600 mb-6">Tell your friends about Glow Beauty!</p>
+        <p className="text-gray-600 mb-6">Tell your friends about SkinThesis!</p>
         
         <div className="space-y-3 mb-6">
           <button className="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
